@@ -5,6 +5,5 @@ Our Team Members Include:
 (2) Patrick Nwabue
 (3) Ayomide Akosile
 (4) Richard Nguyen
-(5) Sahas Veera
 
 
