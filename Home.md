@@ -26,4 +26,5 @@ Once during our 6:30-9:30PM recitation and once every Wednesday from 4PM-5PM (su
 Implementation Methodology: Agile Development
 
 ## **User Stories**
-User Stories (All TAs and Instructors should have access): https://bap-haas.atlassian.net/jira/software/projects/BS123/boards/2
+(All TAs and Instructors should have access)
+https://bap-haas.atlassian.net/jira/software/projects/BS123/boards/2
