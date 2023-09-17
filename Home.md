@@ -7,9 +7,9 @@ Our Team Members Include:
 (4) Richard Nguyen
 
 ***
+
 Sprint Velocity: We plan on meeting twice a week
 Once during our 6:30-9:30PM recitation and once every Wednesday from 4PM-5PM (subject to change based on availability)
-***
 
 ## **Collaboration Tools:**
 * Communication: 
