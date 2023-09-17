@@ -12,7 +12,7 @@ Once during our 6:30-9:30PM recitation and once every Wednesday from 4PM-5PM (su
 Collaboration Tools:
 * Communication: 
 * Development: Slack (Discord as a backup)
-* * Urgent Information / Updates: Direct iMsg Messages
+  * Urgent Information / Updates: Direct iMsg Messages
 * Project Management: Jira
 * Roadmapping: Milanote
 * File Sharing: Google Drive
