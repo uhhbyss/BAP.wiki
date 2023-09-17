@@ -1,4 +1,4 @@
-Welcome to the BAP wiki!
+# Welcome to the BAP wiki!
 
 Our Team Members Include:
 (1) Bisaam Hassan
@@ -9,7 +9,7 @@ Our Team Members Include:
 Sprint Velocity: We plan on meeting twice a week
 Once during our 6:30-9:30PM recitation and once every Wednesday from 4PM-5PM (subject to change based on availability)
 
-Collaboration Tools:
+**_Collaboration Tools:_**
 * Communication: 
   * Development: Slack (Discord as a backup)
   * Urgent Information / Updates: Direct iMsg Messages
