@@ -6,4 +6,4 @@ Our Team Members Include:
 (3) Ayomide Akosile
 (4) Richard Nguyen
 
-User Stories (Need permissions): https://bap-haas.atlassian.net/jira/software/projects/BS123/boards/2
+User Stories (All TAs and Instructors should have access): https://bap-haas.atlassian.net/jira/software/projects/BS123/boards/2
