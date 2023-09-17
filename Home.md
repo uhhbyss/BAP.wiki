@@ -11,7 +11,7 @@ Sprint Velocity: We plan on meeting twice a week
 Once during our 6:30-9:30PM recitation and once every Wednesday from 4PM-5PM (subject to change based on availability)
 ***
 
-**_Collaboration Tools:_**
+**Collaboration Tools:**
 * Communication: 
   * Development: Slack (Discord as a backup)
   * Urgent Information / Updates: Direct iMsg Messages
