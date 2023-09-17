@@ -33,3 +33,4 @@ Implementation Methodology: Agile Development
 https://bap-haas.atlassian.net/jira/software/projects/BS123/boards/2
 
 ## **High Level Sketch**
+![Checkpoint1 drawio](https://github.com/uhhbyss/BAP/assets/112134036/fde56bb0-b0d5-46e0-8e02-5d986d7b60fa)
