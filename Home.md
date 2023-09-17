@@ -1,15 +1,18 @@
 # Welcome to the BAP wiki!
 
+## Team Structure
 Our Team Members Include:
 (1) Bisaam Hassan
 (2) Patrick Nwabue
 (3) Ayomide Akosile
 (4) Richard Nguyen
 
-Sprint Velocity: We plan on meeting twice a week
-Once during our 6:30-9:30PM recitation and once every Wednesday from 4PM-5PM (subject to change based on availability)
+## Sprint Velocity
+We plan on meeting twice a week
+* Once during our 6:30-9:30PM recitation 
+* Once every Wednesday from 4PM-5PM (subject to change based on availability)
 
-## **Collaboration Tools:**
+## **Collaboration Tools**
 * Communication: 
   * Development: Slack (Discord as a backup)
   * Urgent Information / Updates: Direct iMsg Messages
