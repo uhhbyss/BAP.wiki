@@ -28,3 +28,5 @@ Implementation Methodology: Agile Development
 ## **User Stories**
 (All TAs and Instructors should have access)
 https://bap-haas.atlassian.net/jira/software/projects/BS123/boards/2
+
+## **High Level Sketch**
